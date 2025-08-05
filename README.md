@@ -1,2 +1,3 @@
-# CV
-Repositório com meu currículo em formatos HTML e PDF, contendo minhas informações acadêmicas, técnicas e profissionais.
+# Currículo
+
+Este repositório contém meu currículo profissional com foco na área de Tecnologia da Informação. O conteúdo foi desenvolvido em HTML/CSS para web.
